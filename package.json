@@ -1,0 +1,33 @@
+{
+  "name": "polyglotshift",
+  "version": "0.1.0",
+  "description": "Node.js/Java to Go transpiler",
+  "main": "dist/cli.js",
+  "bin": {
+    "polyglotshift": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "jest",
+    "start": "node dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.54.0",
+    "@babel/parser": "^7.29.3",
+    "@babel/traverse": "^7.29.0",
+    "@babel/types": "^7.29.0",
+    "chokidar": "^3.6.0",
+    "commander": "^12.1.0",
+    "java-parser": "^3.0.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.0.0",
+    "jest": "^30.0.0",
+    "ts-jest": "^29.4.0",
+    "typescript": "^5.9.0"
+  }
+}

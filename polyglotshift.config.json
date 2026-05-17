@@ -1,0 +1,15 @@
+{
+  "input": "./src",
+  "output": "./go-output",
+  "language": "typescript",
+  "goPackage": "main",
+  "goModule": "github.com/yourorg/yourservice",
+  "httpFramework": "gin",
+  "aiAssist": false,
+  "anthropicApiKey": "${ANTHROPIC_API_KEY}",
+  "excludePatterns": ["**/*.test.ts", "**/node_modules/**"],
+  "customMappings": {
+    "lodash.get": "manual",
+    "moment": "time"
+  }
+}
